@@ -24,6 +24,14 @@ update `VERSION`, and start a new **Unreleased** section.
 
 ## Unreleased
 
+Nothing yet.
+
+## 0.2.0 - 2027-01-01
+
+Adds AI skills that research and learn from corrections, the AI-readiness
+check, and the docs health report. Nothing in `docs-kit.yml` was renamed, so
+existing setups keep working; turn on the new checks to use them.
+
 ### Added
 
 - **Docs health report** (`scripts/health/report.mjs`): every page's
