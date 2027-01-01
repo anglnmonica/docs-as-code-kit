@@ -156,7 +156,9 @@ turned on.
 
 The current version is in [`VERSION`](VERSION), and every change is in the
 [changelog](CHANGELOG.md). To stay on a version you've tested, copy the
-kit's files from that version's release on GitHub, instead of from `main`.
+kit's files from that version's
+[release on GitHub](https://github.com/anglnmonica/docs-as-code-kit/releases),
+instead of from `main`.
 
 ## License
 
